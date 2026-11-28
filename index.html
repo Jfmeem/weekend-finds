@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekend Finds | Storefront Demo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="navbar">
+            <a class="nav-logo border" href="index.html">Weekend Finds</a>
+            <div class="nav-address border">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-second">Bangladesh</p>
+                </div>
+            </div>
+            <div class="nav-search">
+                <select class="search-select" aria-label="Search category">
+                    <option>All</option>
+                </select>
+                <input type="search" placeholder="Search Weekend Finds" class="search-input" aria-label="Search Weekend Finds">
+                <div class="search-icon" aria-hidden="true">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="nav-language border">
+                <span class="country-flag" role="img" aria-label="Bangladesh flag"></span>
+                <span>EN</span>
+            </div>
+            <div class="nav-sign-in border">
+                <p><span>Hello, Sign in</span></p>
+                <p class="nav-second">Account &amp; Lists</p>
+            </div>
+            <div class="nav-return border">
+                <p><span>Returns</span></p>
+                <p class="nav-second">&amp; Orders</p>
+            </div>
+            <div class="nav-cart border">
+                <i class="fa-solid fa-cart-shopping"></i> Cart
+            </div>
+        </div>
+        <nav class="panel" aria-label="Collections">
+            <a href="#seasonal">Seasonal picks</a>
+            <a href="#kitchen">Kitchen &amp; table</a>
+            <a href="#carry">Everyday carry</a>
+            <a href="#tech">Tech essentials</a>
+        </nav>
+    </header>
+
+    <main class="storefront">
+        <section class="showcase" id="seasonal" aria-labelledby="seasonal-title">
+            <div class="showcase-copy">
+                <p class="showcase-label">Seasonal picks</p>
+                <h1 id="seasonal-title">Good finds for everyday living.</h1>
+                <p class="showcase-description">From a warmer kitchen to a lighter commute, find something for the routines you love.</p>
+                <a class="collection-link" href="#collections">Explore collections <span aria-hidden="true">↓</span></a>
+            </div>
+            <img class="showcase-image" src="seasonal-picks.webp" width="1536" height="1024"
+                alt="A terracotta table lamp, a ribbed vase, and ceramic bowls in warm sunlight">
+        </section>
+
+        <section class="collections" id="collections" aria-labelledby="collections-title">
+            <h2 id="collections-title">Shop by collection</h2>
+            <div class="collection-grid">
+                <article class="collection" id="kitchen">
+                    <div class="collection-image kitchen-image" role="img" aria-label="A rust-colored kettle and ceramic cups"></div>
+                    <div class="collection-copy">
+                        <h3>Kitchen &amp; table</h3>
+                        <p>Useful pieces for slow mornings and shared meals.</p>
+                    </div>
+                </article>
+                <article class="collection" id="carry">
+                    <div class="collection-image carry-image" role="img" aria-label="A canvas day bag and an olive overshirt"></div>
+                    <div class="collection-copy">
+                        <h3>Everyday carry</h3>
+                        <p>Layers and bags for the days you spend out and about.</p>
+                    </div>
+                </article>
+                <article class="collection" id="tech">
+                    <div class="collection-image tech-image" role="img" aria-label="Cream headphones and a compact speaker"></div>
+                    <div class="collection-copy">
+                        <h3>Tech essentials</h3>
+                        <p>Simple gear for listening, working, and winding down.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
